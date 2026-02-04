@@ -24,4 +24,13 @@ input{
     background-color: #ffffff;
     padding: 10px;
     border-radius: 5px;
+    width: 100px;
+    height: 30px;
+    text-align: center;
+    align-items: center;   
+}
+
+.ope{
+    margin-top: 20px;
+    font-weight: bold;
 }
